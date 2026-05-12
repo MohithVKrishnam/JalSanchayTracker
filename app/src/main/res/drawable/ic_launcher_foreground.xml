@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Water Drop -->
+    <path
+        android:fillColor="#06B6D4"
+        android:pathData="M54,24C54,24 32,52 32,70C32,82.15 41.85,92 54,92C66.15,92 76,82.15 76,70C76,52 54,24 54,24Z" />
+
+    <!-- Eco Leaf inside the drop -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M54,84C54,84 64,74 64,66C64,58 54,54 54,54C54,54 44,58 44,66C44,74 54,84 54,84Z" />
+
+    <!-- Small Shine Reflection -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:alpha="0.3"
+        android:pathData="M44,64C44,64 42,68 42,72C42,74 43,76 43,76"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeColor="#FFFFFF" />
+</vector>
