@@ -127,8 +127,8 @@ This project helped in gaining practical exposure to:
 B.E. Artificial Intelligence & Machine Learning  
 BGS College of Engineering and Technology  
 
-GitHub: https://github.com/yourusername  
-LinkedIn: https://linkedin.com/in/yourprofile
+GitHub: https://github.com/MohithVKrishnam 
+LinkedIn: https://www.linkedin.com/in/mohithvkrishnam/ 
 
 ---
 
